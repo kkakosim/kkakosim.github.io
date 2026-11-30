@@ -1,0 +1,366 @@
+themes:
+  - id: energy
+    label: Energy
+    description: Solar thermal, concentrated light, hydrogen, fuels, and materials synthesis
+    color: "#d97706"
+    fill: "rgba(217, 119, 6, 0.09)"
+    stroke: "rgba(217, 119, 6, 0.55)"
+
+  - id: environment
+    label: Environment
+    description: Air quality, particulate matter, CO2 capture, emissions, and sustainability
+    color: "#059669"
+    fill: "rgba(5, 150, 105, 0.09)"
+    stroke: "rgba(5, 150, 105, 0.55)"
+
+  - id: process-safety
+    label: Process Safety
+    description: Toxic gas dispersion, underground/subsea releases, ingress, and crowd evacuation
+    color: "#dc2626"
+    fill: "rgba(220, 38, 38, 0.09)"
+    stroke: "rgba(220, 38, 38, 0.55)"
+
+topics:
+  - id: hydrogen-production
+    label: Hydrogen Production
+    themes: [energy]
+    aliases:
+      - hydrogen production
+      - hydrogen generation
+      - hydrogen evolution
+      - water splitting
+      - sulfur ammonia
+      - hybrid-sulfur
+      - photocatalytic hydrogen
+      - h2 production
+
+  - id: carbides-synthesis
+    label: Carbides Synthesis
+    themes: [energy]
+    aliases:
+      - calcium carbide
+      - carbide
+      - carbides
+
+  - id: acetylene-production
+    label: Acetylene Production
+    themes: [energy]
+    aliases:
+      - acetylene
+      - coke characterization
+
+  - id: co2-capture
+    label: CO2 Capture & Conversion
+    themes: [environment, energy]
+    aliases:
+      - co2 capture
+      - carbon capture
+      - co2 conversion
+      - co2 utilization
+      - dry reforming
+      - pH swing
+      - carbonates
+      - gas separation
+      - separation membranes
+
+  - id: syngas
+    label: Syngas
+    themes: [energy]
+    aliases:
+      - syngas
+      - reforming of methane
+      - methane reforming
+      - synthesis gas
+
+  - id: solar-process-heat
+    label: Solar Receivers & Process Heat
+    themes: [energy]
+    aliases:
+      - solar receiver
+      - volumetric receiver
+      - process heat
+      - solar simulator
+      - concentrated solar
+      - solar spectrum
+      - precalciner
+      - caco3
+      - thermochemical
+      - photophoretic
+      - thermo-photophoretic
+      - bioclimatic
+
+  - id: photoreactors
+    label: Photoreactors & Photocatalysis
+    themes: [energy, environment]
+    aliases:
+      - photoreactor
+      - photocataly
+      - photo-electro
+      - photo electro
+      - photoelectro
+      - covalent organic framework
+
+  - id: photovoltaics
+    label: Concentrated PV & PCM
+    themes: [energy]
+    aliases:
+      - photovoltaic
+      - phase change material
+      - pcm
+      - cpv
+
+  - id: plasma-aerosol-synthesis
+    label: Plasma & Aerosol Synthesis
+    themes: [energy, environment]
+    aliases:
+      - cold plasma
+      - plasma jet
+      - aerosol spray
+      - microfluidic
+      - continuous synthesis
+      - bioactive material
+      - nanomaterials
+      - nanocomposites
+      - carbon nanotubes
+
+  - id: photodegradation
+    label: Photodegradation & Aging
+    themes: [environment, energy]
+    aliases:
+      - photodegradation
+      - light aging
+      - conjugated polymer
+      - conjugated
+      - photocyclization
+      - alkyd paint
+      - polymer aging
+
+  - id: thermophysical-properties
+    label: Thermophysical Properties
+    themes: [energy]
+    aliases:
+      - thermal conductivity
+      - transient hot wire
+      - transient hot-wire
+      - density and viscosity
+      - dense fluid transport
+      - thermal comfort
+      - perforation pattern
+      - bioclimatic
+
+  - id: engineering-education
+    label: Engineering Education
+    themes: [energy, process-safety]
+    aliases:
+      - engineering education
+      - energy education
+      - flipped classroom
+      - flipped-classrooms
+      - blended learning
+      - blended-learning
+      - teaching safety
+      - augmented reality in engineering
+
+  - id: particulate-matter
+    label: Particulate Matter
+    themes: [environment]
+    aliases:
+      - particulate matter
+      - fugitive dust
+      - fugitive particulate
+      - dust
+      - aerosol
+      - spartan
+      - bioaerosol
+      - powder bed
+      - particle segregation
+      - particle deposits
+      - passive sampler
+
+  - id: air-pollution
+    label: Air Pollution & IAQ
+    themes: [environment]
+    aliases:
+      - air pollution
+      - air quality
+      - indoor air
+      - iaq
+      - nox
+      - fugitive volatile organic
+      - voc
+      - nuisance
+      - airborne emission
+      - airborne event
+      - airborne
+      - coronavirus
+      - coronaviruses
+      - aerodynamic
+      - street canyon
+      - inhomogeneous emissions
+      - reproductive health
+      - mass transfer
+      - pollutants concentration
+      - cooking emissions
+
+  - id: evacuation
+    label: Evacuation
+    themes: [process-safety]
+    aliases:
+      - evacuation
+      - crowd
+      - pathfinding
+      - temporary refuge
+      - toxic load
+
+  - id: toxic-releases
+    label: Toxic Releases
+    themes: [process-safety, environment]
+    aliases:
+      - toxic release
+      - toxic gas
+      - h2s
+      - hydrogen sulfide
+      - sour gas
+      - gas dispersion
+      - atmospheric dispersion
+      - gas ingress
+      - emergency preparedness
+      - emergency prediction
+      - source-reconstruction
+      - source reconstruction
+      - lng
+      - pool spread
+
+  - id: underground-releases
+    label: Underground & Subsea Releases
+    themes: [process-safety]
+    aliases:
+      - underground
+      - subsea
+      - underwater
+      - pipeline
+      - pipelines
+
+fundamentals:
+  - id: measurements
+    label: Measurements
+    description: Experimental testing, field sampling, sensors, and material characterization
+    color: "#0891b2"
+    fill: "rgba(8, 145, 178, 0.09)"
+    stroke: "rgba(8, 145, 178, 0.55)"
+    aliases:
+      - measurement
+      - measured
+      - experimental
+      - experiments
+      - characterization
+      - sampler
+      - laboratory
+      - bench scale
+      - lab scale
+      - validation
+      - testing
+      - sensor
+      - density
+      - viscosity
+      - thermal conductivity
+      - exposure
+      - ventilation
+      - field study
+      - monitor
+      - monitoring
+
+  - id: modeling
+    label: Modeling
+    description: CFD, numerical simulation, finite elements, and machine learning surrogates
+    color: "#6366f1"
+    fill: "rgba(99, 102, 241, 0.09)"
+    stroke: "rgba(99, 102, 241, 0.55)"
+    aliases:
+      - model
+      - modeling
+      - modelling
+      - simulation
+      - simulated
+      - cfd
+      - finite element
+      - numerical
+      - deep learning
+      - neural network
+      - symbolic regression
+      - machine learning
+      - computational
+      - surrogate
+      - ray-tracing
+      - dispersion
+      - assessment
+      - calculation
+      - calculations
+      - estimation
+      - design methods
+      - risk analysis
+
+  - id: heat-transfer
+    label: Heat Transfer
+    description: High-temperature thermal transport, PCM, and radiative/convective heating
+    color: "#ea580c"
+    fill: "rgba(234, 88, 12, 0.09)"
+    stroke: "rgba(234, 88, 12, 0.55)"
+    aliases:
+      - heat transfer
+      - thermal
+      - heat flux
+      - phase change
+      - high temperature
+      - endothermic
+      - thermophysical
+      - melting temperature
+      - phoretic
+      - photophoretic
+      - bioclimatic
+
+  - id: light
+    label: Light
+    description: Concentrated solar optics, irradiance, spectroscopy, and photoreaction engineering
+    color: "#ca8a04"
+    fill: "rgba(202, 138, 4, 0.09)"
+    stroke: "rgba(202, 138, 4, 0.55)"
+    aliases:
+      - light
+      - solar
+      - optical
+      - irradiance
+      - radiation
+      - ray-tracing
+      - photoreactor
+      - photo-
+      - photoelectro
+      - photo electro
+      - photocatalytic
+      - photocyclization
+      - concentrated
+      - spectral
+      - spectrum
+
+  - id: kinetics
+    label: Kinetics
+    description: Reaction mechanisms, catalysis, thermodynamics, and conversion rates
+    color: "#16a34a"
+    fill: "rgba(22, 163, 74, 0.09)"
+    stroke: "rgba(22, 163, 74, 0.55)"
+    aliases:
+      - kinetic
+      - kinetics
+      - reaction
+      - catalyst
+      - catalytic
+      - conversion
+      - photoreaction
+      - chemical
+      - sulfate
+      - reforming
+      - equation of state
+      - extraction
+      - valorization
+      - synthesizing
+      - synthesis

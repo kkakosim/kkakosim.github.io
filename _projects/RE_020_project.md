@@ -9,6 +9,8 @@ category: Qatar
 role: LPI
 related_publications: false
 status: finished
+themes: [energy, environment]
+fundamentals: [kinetics, measurements]
 ---
 
 Renewable Energy-Powered Eco-Innovations in Essential Oil Extraction and Waste Valorization

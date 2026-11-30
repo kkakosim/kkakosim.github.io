@@ -1,0 +1,76 @@
+- id: idea-solar-carbide-acetylene
+  title: Concentrated Solar Calcium Carbide & Acetylene Route
+  status: active
+  summary: >-
+    Coupled reaction kinetics, phoretic particle transport, and high-flux radiative heating
+    for solar-driven calcium carbide synthesis and downstream acetylene production.
+  themes: [energy]
+  topics: [carbides-synthesis, acetylene-production, solar-process-heat]
+  fundamentals: [kinetics, heat-transfer, light]
+  people: [tamu-shaikh-i-2024, tamu-melhim-2024]
+
+- id: idea-hybrid-photoreactors
+  title: Hybrid Natural & Artificial Light Photoreactors
+  status: active
+  summary: >-
+    Adaptive solar-plus-LED photoreactor architectures for continuous hydrogen production
+    and photocatalytic conversion under variable irradiance.
+  themes: [energy]
+  topics: [photoreactors, hydrogen-production]
+  fundamentals: [light, modeling, measurements]
+  people: [ahmed-abbas, amer-hakki, tamu-kubbar-2023, tamu-makki-2024]
+
+- id: idea-surrogate-dispersion-safety
+  title: Deep Learning Surrogates for Industrial Toxic Dispersion & Evacuation
+  status: exploring
+  summary: >-
+    Fast ML surrogates trained on CFD atmospheric dispersion simulations coupled with
+    dynamic toxic-load pathfinding for real-time emergency decision support.
+  themes: [process-safety, environment]
+  topics: [toxic-releases, evacuation, air-pollution]
+  fundamentals: [modeling]
+  people: [nikolaos-ntasios-moraitis, george-pitsos, dimitris-tsakiridis, christos-argyropoulos]
+
+- id: idea-aerosol-ph-swing-co2
+  title: Aerosol & pH-Swing Carbon Capture Systems
+  status: exploring
+  summary: >-
+    Intensified gas-liquid-solid mass transfer using aerosol spray contacting and pH-swing
+    regeneration cycles for industrial CO2 capture.
+  themes: [environment, energy]
+  topics: [co2-capture, particulate-matter]
+  fundamentals: [kinetics, measurements]
+  people: [anargyros-stavrinoudis, paraskevi-karathanasi]
+
+- id: idea-portable-cold-plasma
+  title: Portable Cold Plasma & Aerosol Bioactive Synthesis
+  status: active
+  summary: >-
+    Atmospheric-pressure plasma jet characterization and microfluidic/aerosol spray synthesis
+    for surface sterilization and functional bioactive materials.
+  themes: [energy, environment]
+  topics: [plasma-aerosol-synthesis, particulate-matter]
+  fundamentals: [measurements, modeling, kinetics]
+  people: [alexandros-dimakas, louiza-christoudi, maria-stefania-charitonidou, alexandros-akritidis, anastasios-salamotas]
+
+- id: idea-underground-pipeline-deposits
+  title: Underground Gas Releases & Pipeline Powder Bed Interactions
+  status: active
+  summary: >-
+    Subsurface gas migration modeling coupled with wind cross-flow particle deposit correlations
+    around pipeline infrastructure.
+  themes: [process-safety]
+  topics: [underground-releases, particulate-matter, toxic-releases]
+  fundamentals: [modeling, measurements]
+  people: [dimitris-tsakiridis, ola-srour, loukia-konstantou, nikoleta-ioannidou]
+
+- id: idea-symbolic-eos-thermodynamics
+  title: Symbolic Regression for Equations of State & Phase Behavior
+  status: seeking-students
+  summary: >-
+    Interpretable symbolic regression corrections to cubic equations of state for syngas,
+    CO2 mixtures, and high-pressure process simulations.
+  themes: [energy]
+  topics: [syngas, co2-capture]
+  fundamentals: [modeling, kinetics]
+  people: [diogenis-gavras]

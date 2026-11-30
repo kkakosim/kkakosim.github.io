@@ -1,0 +1,706 @@
+current_graduate:
+  - id: dimitris-tsakiridis
+    name: Dimitris Tsakiridis
+    description: Doctorate studies at AUTh (MSc Mechanical Engineer) working on gas pipelines process safety
+    level: graduate
+    status: current
+    affiliation: AUTh
+    match_names: ["Tsakiridis"]
+    themes: [process-safety]
+    topics: [underground-releases, toxic-releases]
+    fundamentals: [modeling, measurements]
+
+  - id: ola-srour
+    name: Ola Srour
+    description: Doctorate studies at Texas A&M University (MSc Chemical Engineer) working on underground gas releases
+    level: graduate
+    status: current
+    affiliation: Texas A&M University
+    match_names: ["Srour"]
+    themes: [process-safety]
+    topics: [underground-releases, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: ahmed-abbas
+    name: Ahmed Abbas
+    description: Doctorate studies at Texas A&M University (MSc Electrical Engineer) working on hybrid natural/artificial light photoreactors
+    level: graduate
+    status: current
+    affiliation: Texas A&M University
+    match_names: ["Abbas, A"]
+    themes: [energy]
+    topics: [photoreactors, hydrogen-production]
+    fundamentals: [light, modeling, measurements]
+
+current_undergraduate:
+  - id: alexandros-dimakas
+    name: Alexandros Dimakas
+    topic_text: design and operational evaluation a portable cold plasma generator
+    level: undergraduate
+    status: current
+    themes: [energy]
+    topics: [plasma-aerosol-synthesis]
+    fundamentals: [measurements]
+
+  - id: iris-alexandra-bouzoura
+    name: Iris-Alexandra Bouzoura
+    topic_text: study of the particle seggregation in 2D beds under heat flux
+    level: undergraduate
+    status: current
+    themes: [energy]
+    topics: [particulate-matter, solar-process-heat]
+    fundamentals: [heat-transfer, measurements]
+
+  - id: maria-messini
+    name: Maria Messini
+    topic_text: heat transfer analysis and modeling of monolithic solar receivers for industrial process heat
+    level: undergraduate
+    status: current
+    themes: [energy]
+    topics: [solar-process-heat]
+    fundamentals: [heat-transfer, modeling, light]
+
+  - id: paschalia-papadaki
+    name: Paschalia Papadaki
+    topic_text: emissions modeling of fugitive volatile organic compounds from industrial plants
+    level: undergraduate
+    status: current
+    themes: [environment]
+    topics: [air-pollution]
+    fundamentals: [modeling]
+
+  - id: nikolaos-ntasios-moraitis
+    name: Nikolaos Ntasios-Moraitis
+    topic_text: development of deep learning models for the analysis of atmospheric dispersion simulations and decision making in the industry
+    level: undergraduate
+    status: current
+    themes: [process-safety, environment]
+    topics: [toxic-releases, air-pollution]
+    fundamentals: [modeling]
+
+  - id: alexandros-akritidis
+    name: Alexandros Akritidis
+    topic_text: the effect of flow conditions on bioactive material synthesis in microfluidic reactors
+    level: undergraduate
+    status: current
+    themes: [energy]
+    topics: [plasma-aerosol-synthesis]
+    fundamentals: [measurements, kinetics]
+
+  - id: anargyros-stavrinoudis
+    name: Anargyros Stavrinoudis
+    topic_text: carbon capture via aerosol and pH swing processes
+    level: undergraduate
+    status: current
+    themes: [environment]
+    topics: [co2-capture, particulate-matter]
+    fundamentals: [kinetics, measurements]
+
+  - id: louiza-christoudi
+    name: Louiza Christoudi
+    topic_text: chemical characterization and modeling of a plasma jet generator
+    level: undergraduate
+    status: current
+    themes: [energy]
+    topics: [plasma-aerosol-synthesis]
+    fundamentals: [measurements, modeling, kinetics]
+
+  - id: loukia-konstantou
+    name: Loukia Konstantou
+    topic_text: correlations for powder bed deposits on pipelines
+    level: undergraduate
+    status: current
+    themes: [process-safety, environment]
+    topics: [particulate-matter, underground-releases]
+    fundamentals: [modeling]
+
+  - id: anastasios-salamotas
+    name: Anastasios Salamotas
+    topic_text: aerosol spray synthesis of bioactive materials
+    level: undergraduate
+    status: current
+    themes: [energy]
+    topics: [plasma-aerosol-synthesis, particulate-matter]
+    fundamentals: [measurements]
+
+  - id: maria-stefania-charitonidou
+    name: Maria-Stefania Charitonidou
+    topic_text: sterilization of surfaces via an atmospheric pressure plasma jet
+    level: undergraduate
+    status: current
+    themes: [environment]
+    topics: [plasma-aerosol-synthesis]
+    fundamentals: [measurements, kinetics]
+
+  - id: diogenis-gavras
+    name: Diogenis Gavras
+    topic_text: improving cubic equations of state with symbolic regression
+    level: undergraduate
+    status: current
+    themes: [energy]
+    topics: [syngas]
+    fundamentals: [modeling, kinetics]
+
+  - id: nikolaos-plakentas
+    name: Nikolaos Plakentas
+    topic_text: kinetis of the ammonium & potassium sulfate solid mixtures
+    level: undergraduate
+    status: current
+    themes: [energy]
+    topics: [hydrogen-production]
+    fundamentals: [kinetics, measurements]
+
+alumni_undergraduate:
+  - id: nikoleta-ioannidou
+    name: Nikoleta Ioannidou
+    year: 2026
+    thesis: Behavior of Particle Deposits on Pipelines under Wind Cross-Flow Conditions
+    level: undergraduate
+    status: alumni
+    match_names: ["Ioannidou"]
+    themes: [process-safety, environment]
+    topics: [particulate-matter, underground-releases]
+    fundamentals: [measurements, modeling]
+
+  - id: paraskevi-karathanasi
+    name: Paraskevi Karathanasi
+    year: 2026
+    thesis: Development and computational simulation of a one-dimensional model for an industrial cement precalciner
+    level: undergraduate
+    status: alumni
+    match_names: ["Karathanasi"]
+    themes: [energy, environment]
+    topics: [solar-process-heat, co2-capture]
+    fundamentals: [modeling, heat-transfer, kinetics]
+
+  - id: george-pitsos
+    name: George Pitsos
+    year: 2026
+    thesis: Extension of evacuation models with dynamic pathfinding based on toxic load exposure
+    level: undergraduate
+    status: alumni
+    match_names: ["Pitsos"]
+    themes: [process-safety]
+    topics: [evacuation, toxic-releases]
+    fundamentals: [modeling]
+
+alumni_doctorate:
+  - id: thor-bjorn-ottosen
+    name: Thor-Bjørn Ottosen
+    year: 2016
+    affiliation: University of South Denmark, Denmark
+    link_label: Dansk Miljørådgivning A/S
+    url: https://www.linkedin.com/in/thorbjoernottosen/
+    level: doctorate
+    status: alumni
+    match_names: ["Ottosen"]
+    themes: [environment]
+    topics: [air-pollution, particulate-matter]
+    fundamentals: [modeling, measurements]
+
+  - id: jibran-khan
+    name: Jibran Khan
+    year: 2018
+    affiliation: University of Aarhus, Denmark
+    link_label: "Assistant Professor, Aarhus University, Denmark "
+    url: https://scholar.google.com/citations?user=tUffwOIAAAAJ&hl=en
+    level: doctorate
+    status: alumni
+    match_names: ["Khan, Jibran", "Khan, J."]
+    themes: [environment]
+    topics: [air-pollution, particulate-matter]
+    fundamentals: [modeling]
+
+  - id: arsenis-hadjimihailides
+    name: Arsenis Hadjimihailides
+    year: 2019
+    affiliation: Aristotle University of Thessaloniki, Greece
+    link_label: Senior Application Engineer at Simtec Software & Services
+    url: https://www.linkedin.com/in/arsenis-chatzimichailidis/
+    level: doctorate
+    status: alumni
+    match_names: ["Chatzimichailidis", "Hadjimihailides"]
+    themes: [process-safety, energy]
+    topics: [toxic-releases]
+    fundamentals: [modeling]
+
+  - id: hala-hassan
+    name: Hala Hassan
+    year: 2020
+    affiliation: University of Surrey, UK
+    link_label: Researcher, Galway, Ireland
+    url: https://www.linkedin.com/in/hala-hassan-ph-d-2535bb1b/
+    level: doctorate
+    status: alumni
+    match_names: ["Hassan, Hala", "Hassan, H."]
+    themes: [environment]
+    topics: [particulate-matter, air-pollution]
+    fundamentals: [measurements, modeling]
+
+  - id: ahmed-badreldin
+    name: Ahmed Badreldin
+    year: 2023
+    affiliation: Texas A&M University, US
+    link_label: Assistant Professor, The University of Mississippi
+    url: https://scholar.google.com/citations?user=NYPLOL4AAAAJ&hl=en
+    level: doctorate
+    status: alumni
+    hidden: true
+    network: false
+
+alumni_postgraduate:
+  - id: lazaros-zarras
+    name: Lazaros Zarras
+    period: 2025-2026
+    note: "MSc studies at Hanze University of Applied Sciences, Netherlands"
+    level: postgraduate
+    status: alumni
+    match_names: ["Zarras"]
+    themes: [energy]
+    topics: [solar-process-heat]
+    fundamentals: [modeling]
+
+  - id: khadija-al-nabhani
+    name: Dr Khadija Al-Nabhani
+    period: 2024-2026
+    note: "working for Earthna at Qatar Foundation"
+    level: postgraduate
+    status: alumni
+    match_names: ["Al-Nabhani"]
+    themes: [environment]
+    topics: [air-pollution, co2-capture]
+    fundamentals: [measurements]
+
+  - id: amer-hakki
+    name: Dr Amer Hakki
+    period: 2024-2025
+    link_label: Senior Research Fellow at Hamad bin Khalifa, University Qatar
+    url: https://be.linkedin.com/in/dr-amer-hakki-6b3458253
+    level: postgraduate
+    status: alumni
+    match_names: ["Hakki"]
+    themes: [energy, environment]
+    topics: [photoreactors, hydrogen-production]
+    fundamentals: [light, kinetics, measurements]
+
+  - id: tayseir-mohammed-abdellateif
+    name: Dr Tayseir Mohammed Abdellateif
+    period: 2018-2022
+    link_label: link
+    url: https://qa.linkedin.com/in/tayseir-mohammed-abdellateif-15670233
+    bracketed_link: true
+    level: postgraduate
+    status: alumni
+    match_names: ["Abdellateif"]
+    themes: [energy, environment]
+    topics: [syngas, co2-capture, solar-process-heat]
+    fundamentals: [light, kinetics, modeling, measurements]
+
+  - id: christos-argyropoulos
+    name: Dr Christos Argyropoulos
+    period: 2016-2019
+    link_label: Faculty at King Fahd University of Petroleum & Minerals (KFUPM), Saudi Arabia
+    url: https://che.kfupm.edu.sa/Department-People/faculty/faculty-details/dr.-christos-d.-argyropoulos
+    level: postgraduate
+    status: alumni
+    match_names: ["Argyropoulos"]
+    themes: [process-safety]
+    topics: [toxic-releases, underground-releases, evacuation]
+    fundamentals: [modeling]
+
+  - id: jawad-sarwar
+    name: Dr Jawad Sarwar
+    period: 2013-2017
+    link_label: Faculty at University of Engineering Technology, Lahore Pakistan
+    url: https://staff.uet.edu.pk/profile/1280
+    level: postgraduate
+    status: alumni
+    match_names: ["Sarwar"]
+    themes: [energy]
+    topics: [photovoltaics, solar-process-heat, syngas]
+    fundamentals: [heat-transfer, light, modeling]
+
+tamu_2012_graduate:
+  - id: tamu-taha-2014
+    name: Taha
+    year: 2014
+    thesis: On The Chemical Mixture Methodologies for Estimation of the Integrated Health Effects
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Taha,"]
+    themes: [environment, process-safety]
+    topics: [air-pollution, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-hassan-2015
+    name: Hassan
+    year: 2015
+    thesis: Developing Emission Factors of Fugitive Particulate Matter Emissions for Construction Sites in the Middle East
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Hassan, H"]
+    themes: [environment]
+    topics: [particulate-matter, air-pollution]
+    fundamentals: [measurements, modeling]
+
+  - id: tamu-elkhalifa-2016
+    name: Elkhalifa
+    year: 2016
+    thesis: Improved Source-Reconstruction Through the Exploitation of Dose-Response Models
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Elkhalifa"]
+    themes: [process-safety]
+    topics: [toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-chakroun-2016
+    name: Chakroun
+    year: 2016
+    thesis: Computational Modeling for Dense Gas Dispersion for Variable Stability Classes
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Chakroun"]
+    themes: [process-safety]
+    topics: [toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-ashraf-2016
+    name: Ashraf
+    year: 2016
+    thesis: Study of Toxic Gas Ingress in Non-Process Areas
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Ashraf"]
+    themes: [process-safety]
+    topics: [toxic-releases]
+    fundamentals: [modeling, measurements]
+
+  - id: tamu-muttar-2016
+    name: Muttar
+    year: 2016
+    thesis: Solar Assisted and Ammonia Based Coupled DeSOx and DeNOX for Waste Gas Treatment
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Muttar"]
+    themes: [environment, energy]
+    topics: [air-pollution]
+    fundamentals: [kinetics, light]
+
+  - id: tamu-shazeed-2017
+    name: Shazeed
+    year: 2017
+    thesis: Chemical Plant Analysis of Hydrogen Production Based on the Hybrid-Sulfur Ammonia Water Splitting Cycle
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Shazeed"]
+    themes: [energy]
+    topics: [hydrogen-production]
+    fundamentals: [modeling, kinetics]
+
+  - id: tamu-abbas-2017
+    name: Abbas
+    year: 2017
+    thesis: Electrical Output Evaluation of a Concentrated Photovoltaic System Coupled with a Phase Change Material for Qatar Weather  Conditions
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Abbas, Qamar", "Abbas, Q"]
+    themes: [energy]
+    topics: [photovoltaics]
+    fundamentals: [heat-transfer, modeling, measurements]
+
+  - id: tamu-naser-2018
+    name: Naser
+    year: 2018
+    thesis: Utility System Optimization Under Air Quality Considerations
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Naser"]
+    themes: [environment, energy]
+    topics: [air-pollution]
+    fundamentals: [modeling]
+
+  - id: tamu-ali-2018
+    name: Ali
+    year: 2018
+    thesis: Investigating the Gas Dispersion from Subsea Gas Releases in Shallow Waters
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Ali, S"]
+    themes: [process-safety]
+    topics: [underground-releases, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-daoudi-2018
+    name: Daoudi
+    year: 2018
+    thesis: Modeling of Gas Release from an Underground Pipeline
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Daoudi"]
+    themes: [process-safety]
+    topics: [underground-releases, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-shaikh-2018
+    name: Shaikh
+    year: 2018
+    thesis: A Dosage Based Methodology to Simulate Crowd Evacuations in Toxic Environments
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Shaikh, N"]
+    themes: [process-safety]
+    topics: [evacuation, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-hamza-2022
+    name: Hamza
+    year: 2022
+    thesis: Developing Particulate Matte Emission Factors for the Vehicle Fleet in Doha
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Hamza"]
+    themes: [environment]
+    topics: [particulate-matter, air-pollution]
+    fundamentals: [measurements, modeling]
+
+  - id: tamu-khalil-2020
+    name: Khalil
+    year: 2020
+    thesis: Novel Concentrated-light Aging Techniques for High-Temperature and Solar-Energy Materials
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Khalil"]
+    themes: [energy, environment]
+    topics: [photodegradation, solar-process-heat]
+    fundamentals: [light, measurements]
+
+  - id: tamu-imran-2020
+    name: Imran
+    year: 2020
+    thesis: Modeling and Evaluating the Dispersion of a Underwater Sour Gas Release in Shallow Waters
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Imran"]
+    themes: [process-safety]
+    topics: [underground-releases, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-srour-2020
+    name: Srour
+    year: 2020
+    thesis: Modeling of a Gas Release from Underground Pipeline
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Srour"]
+    themes: [process-safety]
+    topics: [underground-releases, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-adia-2020
+    name: Adia
+    year: 2020
+    thesis: Modeling and Simulation of Crowd Evacuations in Toxic Environments by Considering the Impact of Dosage
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Adia"]
+    themes: [process-safety]
+    topics: [evacuation, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-fathima-2020
+    name: Fathima
+    year: 2020
+    thesis: Reaction Kinetics and Modelling of the Hybrid Sulfur Ammonia Solar Thermochemical Water-Splitting Cycle in Aerosol Phase
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Fathima"]
+    themes: [energy]
+    topics: [hydrogen-production]
+    fundamentals: [kinetics, modeling, light]
+
+  - id: tamu-jamaleddin-2021
+    name: Jamaleddin
+    year: 2021
+    thesis: 3D Modelling of CaCO3 Reacting Spherical Particles
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Jamaleddin"]
+    themes: [energy, environment]
+    topics: [solar-process-heat, co2-capture]
+    fundamentals: [modeling, heat-transfer, kinetics]
+
+  - id: tamu-ali-2021
+    name: Ali
+    year: 2021
+    thesis: Design of a Prototype Receptor Centric Decision Support System for Studying the Impact of Hypothetical Nuclear Accidents & Their Mitigation
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Ali, M"]
+    themes: [process-safety]
+    topics: [toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-imam-2021
+    name: Imam
+    year: 2021
+    thesis: Fabrication and Testing of Novel Nanocomposites for Solar Driven Environmental and Energy Applications
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Imam"]
+    themes: [energy, environment]
+    topics: [plasma-aerosol-synthesis, photoreactors]
+    fundamentals: [light, measurements]
+
+  - id: tamu-salih-2021
+    name: Salih
+    year: 2021
+    thesis: Enhancing the Volumetric Effect of Point-Focusing Concentrating Solar Receivers via Partially Reflective Surfaces
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Salih"]
+    themes: [energy]
+    topics: [solar-process-heat]
+    fundamentals: [light, heat-transfer, modeling]
+
+  - id: tamu-kubbar-2023
+    name: Kubbar
+    year: 2023
+    thesis: Design and Modelling of Bench Scale Photocatallytic Reactors for Hydrogen Evolution
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Kubbar"]
+    themes: [energy]
+    topics: [photoreactors, hydrogen-production]
+    fundamentals: [light, modeling, measurements]
+
+  - id: tamu-helali-2022
+    name: Helali
+    year: 2022
+    thesis: Quantification and Comparison of Natural and Accelerated Photodegradation of Alkyd Paints
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Helali"]
+    themes: [environment]
+    topics: [photodegradation]
+    fundamentals: [light, measurements]
+
+  - id: tamu-arief-2022
+    name: Arief H.
+    year: 2022
+    thesis: Analysis of Upgrading Existing Building into Temporary Refuge to Shelter Personnel in Event of Major H2S Release
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Arief"]
+    themes: [process-safety]
+    topics: [evacuation, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-makki-2024
+    name: Makki Sh.
+    year: 2024
+    thesis: Scale Up of a Hybrid Photocatalytic Hydrogen Production System
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Makki"]
+    themes: [energy]
+    topics: [hydrogen-production, photoreactors]
+    fundamentals: [light, modeling, measurements]
+
+  - id: tamu-melhim-2024
+    name: Melhim A
+    year: 2024
+    thesis: Experimental Dataset and Numerical Model Validation of a Lab Scale Solar Volumetric Receiver for High Temperature Industrial Heating
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Melhim"]
+    themes: [energy]
+    topics: [solar-process-heat]
+    fundamentals: [heat-transfer, light, modeling, measurements]
+
+  - id: tamu-shaikh-i-2024
+    name: Shaikh I
+    year: 2024
+    thesis: Investigating Intrinsic Calcium Carbide Production, Reaction Kinetics and Phoretic Phenomena for Concentrated Solar Power Applications
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Shaikh, I"]
+    themes: [energy]
+    topics: [carbides-synthesis, acetylene-production, solar-process-heat]
+    fundamentals: [kinetics, heat-transfer, light]
+
+  - id: tamu-issa-2024
+    name: Issa N
+    year: 2024
+    thesis: Modeling and Simulation of Outdoor Crowd Evacuation Upon Exposure to Toxic Hydrogen Sulfide Gas
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Issa"]
+    themes: [process-safety]
+    topics: [evacuation, toxic-releases]
+    fundamentals: [modeling]
+
+  - id: tamu-al-subaiei-2025
+    name: Al-Subaiei
+    year: 2025
+    thesis: Covalent Organic Frameworks (COFs) as High-Performance Photocatalysts for Hydrogen Generation
+    level: graduate
+    status: alumni
+    affiliation: TAMUQ
+    match_names: ["Al-Subaiei"]
+    themes: [energy]
+    topics: [hydrogen-production, photoreactors]
+    fundamentals: [light, kinetics, measurements]
+
+tamu_2012_undergraduate_groups:
+  - group: TAMUQ
+    members: >-
+      Abdulaziz (2015), Al-Nadji (2016), Abdulla (2016), Elebiary (2017), De Abreu (2017), Shrouf (2017) Al-Haddad (2018), Lokesh (2018),
+      Elsaid (2018) Al-Heidous (2019), AlSa’di (2018), Al-Ansari (2018), Al-Jaber (2019), Al-Khal (2019), Hassan (2019), Ali (2019),
+      Hafeez (2019), Alhawa (2020), Roustazadeh (2020), Grati (2020), Abraham (2020), Al-Sheeb (2020), Kubbar (2020), Ghazali (2020),
+      Hussain (2020), Kamil (2020), Helali (2020), Abousrafa (2021), Khan (2021), Al-Darwish (2021), Abbasi (2021), Mashhadi (2021),
+      Al-Abdulghani (2021), Al-Kuwari (2021), Mazen (2021), AlBaker (2021), Al-Ansari (2021), Abdulgadir (2021), Al-Subaiei (2022),
+      Youssef E (2022), Hemachandra (2023), ElSayed (2022), Abdulla Gh. (2023), Al-Heidous A. (2023), Tasneem N. (2023),
+      Sayed Af. (2023), Affifi Om. (2023), Abdelrahman Gh (2023), Khan N. (2023), Al-Maiki S (2023), Shan W. (2023),
+      Cassim A. (2024), Al-Thani H. (2024), Al-Ansari J. (2024), Abdelhalim W. (2024), Babikr A. (2024), Cruz Am. (2024),
+      Gundru M. (2024), Henzab N. (2024), Al-Marri S. (2024), Gunanda J. (2024), Henzab N. (2024), Al-Rabbat M. (2024),
+      Aljaidi S. (2024), Khalil Sh. (2024), Boughorbel A. (2024), Muaz H. (2025), Ibrahim Abd. (2025), Rao Sh. (2025),
+      Haque A. (2025), Chaliwalla S. (2025).
+  - group: TAMU (summer)
+    members: >-
+      Haseler D. (2019), Douglas M. (2019), Collier Ch. (2019), Frohreich N. (2022), Pinilla-Silva D. (2022),
+      Thomas J. (2023), Bird W. (2023), Prokhorov M. (2023), Kailing J. (2023)
+  - group: Non-TAMUQ
+    members: >-
+      M.A. Abraham (2017, Queen Mary University of London UK; two summer terms 2015 & 2016),
+      B. Akbar (2017, Lafayette College in PA, USA; one summer term 2015),
+      T. Faiz (2018, Delhi Technological University, India; one summer term 2016)

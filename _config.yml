@@ -404,7 +404,11 @@ filtered_bibtex_keywords:
     preview,
     selected,
     slides,
+    students,
     supp,
+    themes,
+    topics,
+    fundamentals,
     video,
     website,
   ]

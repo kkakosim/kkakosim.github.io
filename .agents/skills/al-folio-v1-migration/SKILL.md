@@ -1,3 +1,10 @@
+---
+name: al-folio-v1-migration
+description: >-
+  Migrate an existing customized al-folio fork to v1.x using the gem-based runtime and override audit workflow.
+  Use when a user asks to migrate a customized al-folio fork or audit local overrides.
+---
+
 # al-folio v1 Migration
 
 Use this skill when a user asks an agent to migrate an existing customized al-folio fork to v1.x.

@@ -1,3 +1,10 @@
+---
+name: al-folio-bootstrap
+description: >-
+  Create, configure, or personalize an al-folio v1.x website while preserving the thin-starter boundary.
+  Use when a user asks to set up, configure, or customize an al-folio v1.x site.
+---
+
 # al-folio Bootstrap
 
 Use this skill when a user asks an agent to create, configure, or personalize a new al-folio v1.x website.
