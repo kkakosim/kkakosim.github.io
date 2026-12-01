@@ -89,7 +89,7 @@ current_undergraduate:
 
   - id: anargyros-stavrinoudis
     name: Anargyros Stavrinoudis
-    topic_text: carbon capture via aerosol and pH swing processes
+    topic_text: carbon capture via aerosol processes
     level: undergraduate
     status: current
     themes: [environment]
