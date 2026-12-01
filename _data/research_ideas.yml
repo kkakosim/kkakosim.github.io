@@ -31,12 +31,11 @@
   fundamentals: [modeling]
   people: [nikolaos-ntasios-moraitis, george-pitsos, dimitris-tsakiridis, christos-argyropoulos]
 
-- id: idea-aerosol-ph-swing-co2
-  title: Aerosol & pH-Swing Carbon Capture Systems
+- id: idea-aerosol-co2
+  title: Aerosol & Carbon Capture Systems
   status: exploring
   summary: >-
-    Intensified gas-liquid-solid mass transfer using aerosol spray contacting and pH-swing
-    regeneration cycles for industrial CO2 capture.
+    Intensified gas-liquid-solid mass transfer using aerosol spray contacting for industrial CO2 capture.
   themes: [environment, energy]
   topics: [co2-capture, particulate-matter]
   fundamentals: [kinetics, measurements]
