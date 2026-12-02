@@ -280,7 +280,6 @@
         "co2 conversion",
         "co2 utilization",
         "dry reforming",
-        "pH swing",
         "carbonates",
         "gas separation",
         "separation membranes"
@@ -699,7 +698,7 @@
       "topics": ["co2-capture", "particulate-matter"],
       "fundamentals": ["kinetics", "measurements"],
       "keywords": ["Current Undergraduate", ""],
-      "summary": "carbon capture via aerosol and pH swing processes",
+      "summary": "carbon capture via aerosol processes",
       "url": "/people/"
     },
     {
@@ -1578,10 +1577,10 @@
       "summary": "Fast ML surrogates trained on CFD atmospheric dispersion simulations coupled with dynamic toxic-load pathfinding for real-time emergency decision support."
     },
     {
-      "id": "idea:idea-aerosol-ph-swing-co2",
+      "id": "idea:idea-aerosol-co2",
       "type": "idea",
-      "label": "Aerosol & pH-Swing Carbon Capture Systems",
-      "shortLabel": "Aerosol & pH-Swing Carbon Capture Systems",
+      "label": "Aerosol & Carbon Capture Systems",
+      "shortLabel": "Aerosol & Carbon Capture Systems",
       "status": "exploring",
       "subtitle": "Research Idea (exploring)",
       "themes": ["environment", "energy"],
@@ -1589,7 +1588,7 @@
       "topics": ["co2-capture", "particulate-matter", "plasma-aerosol-synthesis", "air-pollution"],
       "fundamentals": ["kinetics", "measurements"],
       "keywords": ["exploring"],
-      "summary": "Intensified gas-liquid-solid mass transfer using aerosol spray contacting and pH-swing regeneration cycles for industrial CO2 capture."
+      "summary": "Intensified gas-liquid-solid mass transfer using aerosol spray contacting for industrial CO2 capture."
     },
     {
       "id": "idea:idea-portable-cold-plasma",
@@ -4493,38 +4492,38 @@
       "weight": 1.1
     },
     {
-      "source": "idea:idea-aerosol-ph-swing-co2",
+      "source": "idea:idea-aerosol-co2",
       "target": "topic:co2-capture",
       "kind": "has-topic",
       "weight": 1.2
     },
     {
-      "source": "idea:idea-aerosol-ph-swing-co2",
+      "source": "idea:idea-aerosol-co2",
       "target": "topic:particulate-matter",
       "kind": "has-topic",
       "weight": 1.2
     },
     {
-      "source": "idea:idea-aerosol-ph-swing-co2",
+      "source": "idea:idea-aerosol-co2",
       "target": "topic:plasma-aerosol-synthesis",
       "kind": "has-topic",
       "weight": 1.2
     },
     {
-      "source": "idea:idea-aerosol-ph-swing-co2",
+      "source": "idea:idea-aerosol-co2",
       "target": "topic:air-pollution",
       "kind": "has-topic",
       "weight": 1.2
     },
     {
       "source": "person:anargyros-stavrinoudis",
-      "target": "idea:idea-aerosol-ph-swing-co2",
+      "target": "idea:idea-aerosol-co2",
       "kind": "involves-person",
       "weight": 1.1
     },
     {
       "source": "person:paraskevi-karathanasi",
-      "target": "idea:idea-aerosol-ph-swing-co2",
+      "target": "idea:idea-aerosol-co2",
       "kind": "involves-person",
       "weight": 1.1
     },
