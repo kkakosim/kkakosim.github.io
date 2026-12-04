@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-30'
+  last_updated: '2026-12-04'
 papers:
   vP0NX18AAAAJ:-FonjvnnhkoC:
     citations: 4
@@ -86,7 +86,7 @@ papers:
     title: Toward a high-fidelity model for the identification of underground gas flow regimes resulting from buried pipeline releases
     year: '2022'
   vP0NX18AAAAJ:8AbLer7MMksC:
-    citations: 55
+    citations: 56
     title: 'The spatial relationship between traffic-related air pollution and noise in two Danish cities: Implications for health-related studies'
     year: '2020'
   vP0NX18AAAAJ:9Nmd_mFXekcC:
@@ -120,7 +120,7 @@ papers:
   vP0NX18AAAAJ:BwyfMAYsbu0C:
     citations: 0
     title: Solar receiver with varied reflectivity
-    year: '2023'
+    year: '2026'
   vP0NX18AAAAJ:ClCfbGk0d_YC:
     citations: 0
     title: Kinetic Study for the Hydrogen Production Via Water-Splitting of Ascorbic Acid with a CdS-ZnS/Pt Binary Photocatalyst
@@ -210,7 +210,7 @@ papers:
     title: Concept and demonstration of a fully coupled and dynamic exposure-response methodology for crowd evacuation numerical modelling in airborne-toxic environments
     year: '2020'
   vP0NX18AAAAJ:M05iB0D1s5AC:
-    citations: 65
+    citations: 66
     title: An optimized inverse modelling method for determining the location and strength of a point source releasing airborne material in urban environment
     year: '2017'
   vP0NX18AAAAJ:M3NEmzRMIkIC:
@@ -318,7 +318,7 @@ papers:
     title: Validation of the AirGIS Exposure Modelling System at Different Time Scales (Part II of the spatial and temporal validation of recently updated AirGIS)
     year: '2018'
   vP0NX18AAAAJ:UeHWp8X0CEIC:
-    citations: 317
+    citations: 318
     title: 'Fires, explosions, and toxic gas dispersions: effects calculation and risk analysis'
     year: '2010'
   vP0NX18AAAAJ:UebtZRa9Y70C:
@@ -478,7 +478,7 @@ papers:
     title: Emission models for fugitive particulate matter in hot-dry environments
     year: '2018'
   vP0NX18AAAAJ:eQOLeE2rZwMC:
-    citations: 44
+    citations: 43
     title: Application and evaluation of AERMOD on the assessment of particulate matter pollution caused by industrial activities in the Greater Thessaloniki area
     year: '2011'
   vP0NX18AAAAJ:edDO8Oi4QzsC:
@@ -502,7 +502,7 @@ papers:
     title: A receptor-centric decision support system for the mitigation of nuclear power atmospheric release incidents
     year: '2023'
   vP0NX18AAAAJ:fPk4N6BV_jEC:
-    citations: 46
+    citations: 47
     title: Inverse identification of unknown finite-duration air pollutant release from a point source in urban environment
     year: '2018'
   vP0NX18AAAAJ:fQNAKQ3IYiAC:
@@ -602,7 +602,7 @@ papers:
     title: Experiences from the Application of a Parameter Estimation and Identifiability Analysis Methodology to the Operational Street Pollution Model (OSPM)
     year: '2014'
   vP0NX18AAAAJ:mVmsd5A6BfQC:
-    citations: 24
+    citations: 25
     title: Analysis of the impact of inhomogeneous emissions in the Operational Street Pollution Model (OSPM)
     year: '2015'
   vP0NX18AAAAJ:nrtMV_XWKgEC:
@@ -690,7 +690,7 @@ papers:
     title: "Thermal conductivity of nanofluids\u2013experimental and theoretical"
     year: '2006'
   vP0NX18AAAAJ:u5HHmVD_uO8C:
-    citations: 633
+    citations: 634
     title: Reference data for the density and viscosity of liquid aluminum and liquid iron
     year: '2006'
   vP0NX18AAAAJ:uJ-U7cs_P_0C:
